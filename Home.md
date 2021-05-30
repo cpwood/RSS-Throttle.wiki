@@ -49,8 +49,8 @@ Finally, make a request similar to the following:
 GET https://site.net/api/feed?url=https://www.theguardian.com/uk/rss&when=*T0620&Mode=Delay&limit=5&timezone=Europe/London
 ```
 
-Please take a moment to understand more about the available [parameters](Parameters.md), especially "[When](When.md)" parameters which are core to controlling timing.
+Please take a moment to understand more about the available [parameters](Parameters), especially "[When](When)" parameters which are core to controlling timing.
 
-You can also improve the performance and reliability of the `FeedService` using [caching](Caching.md).
+You can also improve the performance and reliability of the `FeedService` using [caching](Caching).
 
-A few common problems and scenarios are also described on the [Tips](tips.md) page. 
+A few common problems and scenarios are also described on the [Tips](tips) page. 

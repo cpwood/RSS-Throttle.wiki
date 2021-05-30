@@ -12,7 +12,7 @@ This is the URL of the input RSS or Atom feed.
 
 #### When
 
-See the detailed guidance and the examples below.
+See the [detailed guidance](When) and the examples below.
 
 #### Mode
 

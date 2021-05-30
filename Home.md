@@ -5,7 +5,7 @@ RSS Throttle is a .NET Core 3.1 Nuget package that allows you to control the tim
 * filter content by category - either narrowing the content to categories you care about, or removing the content in categories you don't care about; or
 * only deliver content that was published in a specific window of time.
 
-You can use this library to create your own RSS throttling service in an Azure Function in just a few minutes and for very little money!
+You can use this library to create your own RSS throttling service in an [Azure Function](https://github.com/cpwood/RSS-Throttle/tree/main/src/AzureFunction) in just a few minutes and for very little money!
 
 ## Use Case
 
